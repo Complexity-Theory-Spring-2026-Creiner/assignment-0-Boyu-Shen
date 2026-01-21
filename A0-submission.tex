@@ -1,0 +1,64 @@
+\documentclass{article}
+\usepackage[utf8]{inputenc}
+% Uncomment if using graphics
+% \usepackage{graphicx}
+% \graphicspath{{/home/alex/Laptop-Server/Reproduction-Schema-WriteUp/images/}}
+\usepackage[margin=1in]{geometry}
+\usepackage{cancel}
+\usepackage{amsmath}
+\usepackage{amsthm}
+\usepackage{amssymb}
+\usepackage{verbatim}
+\usepackage{hyperref}
+
+\hypersetup{
+    colorlinks=true,
+    linkcolor=blue,
+    filecolor=magenta,      
+    urlcolor=cyan,
+    pdftitle={Overleaf Example},
+    pdfpagemode=FullScreen,
+}
+\urlstyle{same}
+
+\title{Assignment 0}
+\author{Ethan Shen}
+
+\newtheorem{lemma}{Lemma}[section]
+
+\begin{document}
+
+\maketitle
+
+Here is where I would disclose anything that the graders and/or professor should know about, such as outside resources used or classmates who I worked with.
+
+\begin{enumerate}
+    \item 
+    By the chain rule from calculus, we have:
+    \\\begin{align} 
+    \frac{d}{dx}\sin(x^2+6x) &= \cos(x^2+6x)\frac{d}{dx}(x^2+6x) \\&= \cos(x^2+6x)(2x+6)
+    \end{align}
+    \newline
+    \item 
+    DeMorgan’s law says
+    \begin{equation}
+    \neg (A \cap B) \equiv \neg A \cup \neg B
+    \end{equation}
+    \newline
+    \item 
+    \[\begin{array}{|c|c|c|}
+    \hline
+    A & B & A \wedge B 
+    \\\hline T & T & T 
+    \\T & F & F 
+    \\F & T & F 
+    \\F & F & F
+    \\\hline
+    \end{array}\]
+    \newline
+    \item 
+    $\mathbb{R}$ denotes the real numbers. $\mathbb{N}$ denotes the natural numbers. It is of course the case that $\mathbb{N} \subseteq \mathbb{R}$.
+\end{enumerate}
+
+\end{document}
+
